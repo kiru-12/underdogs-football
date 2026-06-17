@@ -1,0 +1,67 @@
+# ============================================================
+# underdog-football — .gitignore
+# ============================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables (API keys, credentials)
+.env
+.env.*
+
+# ------------------------------------------------------------
+# Data directories — track structure only via .gitkeep files
+# ------------------------------------------------------------
+data/raw/*
+data/processed/*
+data/models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Model artefacts (large binary files)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.bin
+
+# Test coverage
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
